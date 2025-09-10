@@ -1,0 +1,131 @@
+/* Creative theme overrides */
+:root {
+  /* Indigo + Cyan palette (cohésive) */
+  --cv-primary: #4f46e5; /* indigo-600 */
+  --cv-secondary: #22d3ee; /* cyan-400 */
+  --cv-accent: #a78bfa; /* violet-300 */
+  --cv-bg: #0b1024; /* deep indigo night */
+  --cv-text: #eef2ff; /* indigo-50 */
+}
+
+html, body {
+  background:
+    radial-gradient(1200px 600px at 10% -10%, rgba(79,70,229,0.28), transparent 60%),
+    radial-gradient(900px 500px at 90% 0%, rgba(34,211,238,0.22), transparent 60%),
+    linear-gradient(180deg, rgba(11,16,36,0.2), rgba(11,16,36,0.9)),
+    url('../images/banner-2.jpg') center/cover no-repeat fixed,
+    var(--cv-bg);
+  color: var(--cv-text);
+}
+
+/* Typography */
+body, .navbar, .dropdown-menu, .modal-content {
+  font-family: 'Poppins', 'Segoe UI', Roboto, Arial, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  background: rgba(11, 16, 36, 0.6) !important;
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+.navbar .navbar-brand {
+  color: var(--cv-text) !important;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+.navbar .nav-link {
+  color: rgba(243, 245, 255, 0.8) !important;
+}
+.navbar .nav-link:hover {
+  color: var(--cv-secondary) !important;
+  text-shadow: 0 0 12px rgba(34,211,238,0.45);
+}
+
+/* Buttons */
+.btn-primary {
+  background: linear-gradient(135deg, var(--cv-primary), var(--cv-secondary));
+  border: 0;
+  color: #fff;
+  box-shadow: 0 10px 24px rgba(79,70,229,0.35);
+}
+.btn-primary:hover {
+  filter: brightness(1.06);
+  box-shadow: 0 12px 28px rgba(34,211,238,0.35);
+}
+.btn-outline-primary {
+  color: var(--cv-secondary);
+  border-color: var(--cv-secondary);
+}
+.btn-outline-primary:hover {
+  background: var(--cv-secondary);
+  color: #0b1024;
+}
+
+/* Cards and surfaces */
+.card, .modal-content, .dropdown-menu {
+  background: rgba(14, 19, 44, 0.82);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+  color: var(--cv-text);
+}
+
+/* Forms */
+.form-control, .form-select {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.12);
+  color: var(--cv-text);
+}
+.form-control::placeholder, .form-select::placeholder { color: rgba(238,242,255,0.55); }
+.form-control:focus, .form-select:focus {
+  border-color: var(--cv-secondary);
+  box-shadow: 0 0 0 0.25rem rgba(34,211,238,0.25);
+}
+
+/* Links */
+a { color: var(--cv-secondary); }
+a:hover { color: #67e8f9; }
+
+/* Footer */
+footer.bg-dark {
+  background: linear-gradient(180deg, rgba(11,16,36,0), rgba(11,16,36,0.95)), #0b1024 !important;
+  border-top: 1px solid rgba(255,255,255,0.06);
+}
+
+/* Utility: glass section wrapper */
+.glass {
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.08);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+  backdrop-filter: blur(8px);
+  border-radius: 16px;
+}
+
+/* Hero/banner enhancements if present */
+.hero, .banner, .jumbotron {
+  background: linear-gradient(rgba(11,16,36,0.45), rgba(11,16,36,0.75)), url('../images/banner-6.jpg') center/cover no-repeat;
+  color: var(--cv-text);
+}
+
+/* Table tweaks */
+.table {
+  color: var(--cv-text);
+}
+.table thead th {
+  border-bottom-color: rgba(255,255,255,0.12);
+}
+.table tbody tr {
+  border-color: rgba(255,255,255,0.06);
+}
+
+/* Tag/pill */
+.badge.bg-primary, .badge-primary {
+  background: linear-gradient(135deg, var(--cv-primary), var(--cv-secondary)) !important;
+}
+
+/* Animations */
+/* Subtle motion on hover only */
+.btn-primary { transition: transform 200ms ease, box-shadow 200ms ease, filter 200ms ease; }
+.btn-primary:hover { transform: translateY(-2px); }
+
+
